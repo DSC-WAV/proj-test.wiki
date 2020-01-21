@@ -1,5 +1,7 @@
 ### Step 1: fork the repository (only done once)
 
+This will generally be done into your personal organization (github.com/USERNAME).
+
 ### Step 2: specify a new remote upstream repository that will be synced with the fork (only done once)
 
 1. at the shell, change to the location of your forked repository
