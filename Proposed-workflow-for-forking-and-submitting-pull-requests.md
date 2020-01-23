@@ -27,6 +27,43 @@ This should yield output of the following form:
 > upstream  https://github.com/DSC-WAV/ORIGINAL_REPOSITORY.git (push)
 ```
 
+## Creating new functionality
+
+1. Create an issue at the main github DSC-WAV repository describing the new feature to be added and assign the issue to the person doing the coding.
+
+2. Make sure what you have locally is up to date
+
+`git fetch upstream`   # safer than git pull in that it allows/requires you to do the merging manually
+or
+
+`git pull`     # this will do any necessary merging that can happen without your intervention
+
+3. Create a branch named after the issue number (e.g., issue00X). Pad to 3 digits.
+
+There are times when it may be preferable to set up a different branch on the main repo.  Consult with the scrum master in case of questions.  
+
+`git branch issue00X upstream/master`   # create the new topic branch based on upstream/master
+git checkout issue00X             # switch to the new branch (can also be done inside RStudio)
+The last two commands can be combined into
+
+git checkout -b issue001 origin/beta
+At this point, **the new topic branch is only on your local machine**. 
+
+(You could build and checkout the new branch using
+git checkout -b issue001 beta
+but this links your new work to other work you have done since your local beta was in sync with origin/beta. Sometimes this might be just what you want. But if you can work from origin/beta, that is probably the better way to go -- especially if you abandon work currently in the local beta but not in origin/beta.)
+
+Create, document, and test code, committing frequently as you work.
+git commit              # or click on commit button in RStudio
+# do some stuff
+bin/checkpackage.sh     # check that everything is still OK
+git commit              # or click on commit button in RStudio
+Whenever possible, new code should result in new examples, new unit tests, or both.
+use bin/checkpackage.sh to make sure documentation is up to snuff, examples work, tests pass.
+First line of commit message should be a short description of committed work. Second line should be blank. The next few lines can add additional details.
+Avoid committing too many things all at once. Commits are cheap.
+It is possible to get back to the state you were in at any commit.
+Need consultation? Push your topic branch so the rest of us can see it.
 ## Syncing a fork (done regularly)
 
 1. Change the current working directory to your local project.
@@ -35,9 +72,9 @@ This should yield output of the following form:
 
 `git fetch upstream`
 
-3. Check out your fork's local master branch:
+3. Check out your fork's local branch:
 
-`git checkout master`
+`git checkout issue00X`
 
 4. Merge the changes from upstream/master into your local master branch. This brings your fork's master branch into sync with the upstream repository, without losing your local changes.
 
