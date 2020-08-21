@@ -88,11 +88,14 @@ If your local branch didn't have any unique commits, git will instead perform a 
 
 ## [Reviewing a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-changes-in-pull-requests) (done one or more times per pull request)
 
+Reviews allow for discussion of proposed changes and help ensure that the changes meet the repository's contributing guidelines and other quality standards. 
+
 After a pull request is opened, anyone with read access can review and comment on the changes it proposes. You can also suggest specific changes to a line, which the author can apply directly from the pull request. For more information, see "[Reviewing proposed changes in a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-proposed-changes-in-a-pull-request)."
 
-Repository owners and collaborators can request a pull request review from a specific person. Organization members can also request a pull request review from a team with read access to the repository. For more information, see "[Requesting a pull request review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/requesting-a-pull-request-review)." 
+Repository owners and collaborators can request a pull request review from a specific person. Organization members can also request a pull request review from a team with read access to the repository. 
 
-Reviews allow for discussion of proposed changes and help ensure that the changes meet the repository's contributing guidelines and other quality standards. You can define which individuals or teams own certain types or areas of code in a CODEOWNERS file. When a pull request modifies code that has a defined owner, that individual or team will automatically be requested as a reviewer.  See https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-reviews for more details.
+See https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-reviews and https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/requesting-a-pull-request-review for more details. 
+
 
 ## [Merging a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request) (done once per pull request)
 
