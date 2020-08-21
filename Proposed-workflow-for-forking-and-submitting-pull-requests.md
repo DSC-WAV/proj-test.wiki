@@ -13,7 +13,7 @@ This will generally be done into your personal organization (github.com/USERNAME
 
 `git remote -v`
 
-3. Specify a new remote upstream repository that will be synced with the fork.
+3. Specify a new remote **upstream** repository that will be synced with the fork.
 
 `git remote add upstream https://github.com/DSC-WAV/ORIGINAL_REPOSITORY.git`
 
