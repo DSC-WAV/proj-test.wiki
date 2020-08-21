@@ -6,7 +6,7 @@ Updated 2020-08-21 based on experiences from the spring semester
 
 This will generally be done into your personal organization (github.com/USERNAME).
 
-### Step 2: specify a new remote upstream repository that will be synced with the fork (only done once)
+### Step 2: specify [a new remote](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork) upstream repository that will be synced with the fork (only done once)
 
 1. at the shell, change to the location of your forked repository
 2. list the current configured remote repository for your fork:
@@ -57,7 +57,7 @@ Avoid committing too many things all at once. Commits are cheap.
 It is possible to get back to the state you were in at any commit.
 Need consultation? Push your topic branch so the rest of us can see it.
 
-## Syncing a fork (done regularly)
+## [Syncing a fork](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) (done regularly)
 
 1. Change the current working directory to your local project.
 
