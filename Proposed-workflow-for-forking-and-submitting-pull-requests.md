@@ -1,4 +1,4 @@
-These instructions are adapted from https://help.github.com/en by Nicholas Horton and Reshama Shaikh for use by DSC-WAV teams.  Kudos to Randall Pruim for some of this functionality.
+These instructions are adapted from https://help.github.com/en by Nicholas Horton and Reshama Shaikh for use by DSC-WAV teams. 
 
 Updated 2020-08-21 based on experiences from the spring semester
 
