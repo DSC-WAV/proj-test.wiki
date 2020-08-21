@@ -17,8 +17,6 @@ This will generally be done into your personal organization (github.com/USERNAME
 
 `git remote add upstream https://github.com/DSC-WAV/ORIGINAL_REPOSITORY.git`
 
-Note that some people tend to use the name `origin` instead of `upstream`: what's important is to decide on a standard naming scheme.
-
 4. Verify the new upstream repository you've specified for your fork.
 
 `git remote -v`
@@ -92,7 +90,7 @@ If your local branch didn't have any unique commits, git will instead perform a 
 
 After a pull request is opened, anyone with read access can review and comment on the changes it proposes. You can also suggest specific changes to a line, which the author can apply directly from the pull request. For more information, see "[Reviewing proposed changes in a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-proposed-changes-in-a-pull-request)."
 
-Repository owners and collaborators can request a pull request review from a specific person. Organization members can also request a pull request review from a team with read access to the repository. For more information, see "[Requesting a pull request review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/requesting-a-pull-request-review)." You can specify a subset of team members to be automatically assigned in the place of the whole team. For more information, see "[Managing code review assignment for your team](https://docs.github.com/en/github/setting-up-and-managing-organizations-and-teams/managing-code-review-assignment-for-your-team)."
+Repository owners and collaborators can request a pull request review from a specific person. Organization members can also request a pull request review from a team with read access to the repository. For more information, see "[Requesting a pull request review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/requesting-a-pull-request-review)." 
 
 Reviews allow for discussion of proposed changes and help ensure that the changes meet the repository's contributing guidelines and other quality standards. You can define which individuals or teams own certain types or areas of code in a CODEOWNERS file. When a pull request modifies code that has a defined owner, that individual or team will automatically be requested as a reviewer.  See https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-reviews for more details.
 
@@ -106,7 +104,5 @@ Reviews allow for discussion of proposed changes and help ensure that the change
 
 4. Below the commit message fields, click the email address drop-down menu and choose a Git author email address. 
 
-5. Click Confirm merge, Confirm squash and merge, or Confirm rebase and merge.
-
-6. Optionally, delete the branch. This keeps the list of branches in your repository tidy.
+5. Click Confirm merge.
 
