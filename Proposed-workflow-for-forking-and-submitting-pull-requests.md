@@ -37,16 +37,23 @@ This should yield output of the following form:
 
 2. Make sure what you have locally is up to date
 
-`git fetch upstream`   # safer than git pull in that it allows/requires you to do the merging manually
+```
+git fetch upstream   # safer than git pull in that it allows/requires you to do the merging manually
+```
+
 or
 
-`git pull`     # this will do any necessary merging that can happen without your intervention
+```
+git pull     # this will do any necessary merging that can happen without your intervention
+```
 
 3. Create, document, and test code, committing frequently as you work.
 
-`git commit`             # or click on commit button in RStudio
+```
+git commit             # or click on commit button in RStudio
 # do some stuff
-`git commit`              # or click on commit button in RStudio
+git commit              # or click on commit button in RStudio
+```
 
 Whenever possible, new code should result in new examples, new unit tests, or both.
 
