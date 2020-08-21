@@ -1,5 +1,7 @@
 These instructions are adapted from https://help.github.com/en by Nicholas Horton and Reshama Shaikh for use by DSC-WAV teams.  Kudos to Randall Pruim for some of this functionality.
 
+Updated 2020-08-21 based on experiences from the spring semester
+
 ### Step 1: fork the repository (only done once)
 
 This will generally be done into your personal organization (github.com/USERNAME).
@@ -40,26 +42,7 @@ or
 
 `git pull`     # this will do any necessary merging that can happen without your intervention
 
-3. Create a branch named after the issue number (e.g., issue00X). Pad to 3 digits.
-
-(There are times when it may be preferable to set up a different branch on the main repo.  Consult with the scrum master in case of questions.) 
-
-`git branch issue00X upstream/master`   # create the new topic branch based on upstream/master
-git checkout issue00X             # switch to the new branch (can also be done inside RStudio)
-
-The last two commands can be combined into
-
-`git checkout -b issue00X upstream/master`
-
-At this point, **the new topic branch is only on your local machine**. 
-
-(You could build and checkout the new branch using
-
-`git checkout -b issue00X master`
-
-but this links your new work to other work you have done since your local master was in sync with upstream/master. Sometimes this might be just what you want. But if you can work from upstream/master, that is probably the better way to go -- especially if you abandon work currently in the local master but not in upstream/master.)
-
-5. Create, document, and test code, committing frequently as you work.
+3. Create, document, and test code, committing frequently as you work.
 
 `git commit`             # or click on commit button in RStudio
 # do some stuff
@@ -82,29 +65,21 @@ Need consultation? Push your topic branch so the rest of us can see it.
 
 `git fetch upstream`
 
-3. Check out your fork's local branch:
-
-`git checkout issue00X`
-
 4. Merge the changes from upstream/master into your local master branch. This brings your fork's master branch into sync with the upstream repository, without losing your local changes.
 
 `git merge upstream/master`
 
 If your local branch didn't have any unique commits, Git will instead perform a "fast-forward":
 
-## Creating a pull request (done regularly)
+## Creating a pull request (done regularly when you have commits to merge back into the main repo)
 
-1. On GitHub, navigate to the main page of the repository.
+1. On GitHub, navigate to the main page of the repository (at DSC-WAV).
 
-2. In the "Branch" menu, choose the branch that contains your commits.
+2. Click New pull request.
 
-3. To the right of the Branch menu, click New pull request.
+3. Type a title and description for your pull request.
 
-4. Use the base branch dropdown menu to select the branch you'd like to merge your changes into, then use the compare branch drop-down menu to choose the topic branch you made your changes in.
-
-5. Type a title and description for your pull request.
-
-6. To create a pull request that is ready for review, click Create Pull Request from your fork. To create a draft pull request, use the drop-down and select Create Draft Pull Request, then click Draft Pull Request.
+6. To create a pull request that is ready for review, click Create Pull Request.
 
 ## Reviewing a pull request (done one or more times per pull request)
 
