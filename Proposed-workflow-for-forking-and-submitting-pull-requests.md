@@ -2,9 +2,11 @@ These instructions are adapted from https://help.github.com/en by Nicholas Horto
 
 Updated 2020-08-21 based on experiences from the spring semester
 
-### Step 1: fork the repository (only done once)
+### Step 1: fork and clone the repository (only done once)
 
 This will generally be done into your personal organization (github.com/USERNAME).
+
+Create a new project using version control with the URL for that repo.
 
 ### Step 2: specify [a new remote](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork) upstream repository that will be synced with the fork (only done once)
 
