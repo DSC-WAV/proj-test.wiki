@@ -2,11 +2,13 @@ These instructions are adapted from https://help.github.com/en by Nicholas Horto
 
 Updated 2020-08-21 based on experiences from the spring semester
 
-### Step 1: fork and clone the repository (only done once)
+### Step 1: fork and clone the repository of interest (only done once)
+
+For testing purposes, you may use the https://github.com/DSC-WAV/proj-test repo
 
 This will generally be done into your personal organization (github.com/USERNAME).
 
-Create a new project using version control with the URL for that repo.
+Create a new project using version control with the URL for that repo (using RStudio or Git Desktop).
 
 ### Step 2: specify [a new remote](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork) upstream repository that will be synced with the fork (only done once)
 
@@ -37,11 +39,6 @@ This should yield output of the following form:
 
 2. Make sure what you have locally is up to date
 
-```
-git fetch upstream   # safer than git pull in that it allows/requires you to do the merging manually
-```
-
-or
 
 ```
 git pull     # this will do any necessary merging that can happen without your intervention
@@ -68,21 +65,17 @@ Need consultation? Push your topic branch so the rest of us can see it.
 
 1. Change the current working directory to your local project.
 
-2. Fetch the branches and their respective commits from the upstream repository. Commits to master will be stored in a local branch, `upstream/master`.
+2. Fetch the branches and their respective commits from the upstream repository. 
 
-`git fetch upstream`
-
-4. Merge the changes from `upstream/master` into your local master branch. This brings your fork's master branch into sync with the upstream repository, without losing your local changes.
-
-`git merge upstream/master`
+`git pull`
 
 If your local branch didn't have any unique commits, git will instead perform a "fast-forward":
 
 ## [Creating a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/proposing-changes-to-your-work-with-pull-requests) (done regularly when you have commits to merge back into the main repo)
 
-1. On GitHub, navigate to the main page of the repository (at DSC-WAV).
+1. On GitHub, navigate to the main page of the repository (at github.com/DSC-WAV/ORIGINAL_REPOSITORY).
 
-2. Click New pull request.
+2. Click `New pull request`.
 
 3. Type a title and description for your pull request.
 
